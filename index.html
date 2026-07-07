@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Clientes Refatorado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Cadastro de Clientes</h1>
+    <p>Projeto refatorado com POO, ES Modules, Fetch API e programação funcional.</p>
+
+    <form id="formCliente">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" placeholder="Digite o nome do cliente">
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" placeholder="Digite o e-mail do cliente">
+
+      <button type="submit">Cadastrar Cliente</button>
+    </form>
+
+    <p id="mensagem"></p>
+
+    <section class="resumo">
+      <p id="totalClientes">Total de clientes: 0</p>
+      <p id="emailsCadastrados">E-mails cadastrados: 0</p>
+    </section>
+
+    <h2>Clientes cadastrados</h2>
+    <ul id="listaClientes"></ul>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
