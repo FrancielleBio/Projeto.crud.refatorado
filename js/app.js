@@ -13,7 +13,7 @@ import {
 // Exemplo:
 // const API_URL = "https://crudcrud.com/api/SEU_CODIGO/clientes";
 
-const API_URL = "COLE_AQUI_SUA_URL_DO_CRUDCRUD/clientes";
+const API_URL = "https://crudcrud.com/api/c1d6fc6382a0495393e8e99ddb7f2fb1";
 
 const service = new ClienteService(API_URL);
 
